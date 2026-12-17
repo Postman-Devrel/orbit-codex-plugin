@@ -12,7 +12,7 @@
   "skills": "./skills/",
   "mcpServers": "./mcp.json",
   "interface": {
-    "displayName": "Postman Orbit",
+    "displayName": "Orbit",
     "shortDescription": "Agent-friendly API discovery from the Postman API Network",
     "developerName": "Postman DevRel",
     "category": "Developer Tools"

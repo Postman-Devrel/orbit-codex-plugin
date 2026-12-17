@@ -1,4 +1,4 @@
-# Postman Orbit - Codex Plugin
+# Orbit - Codex Plugin
 
 Discover APIs from the [Postman API Network](https://www.postman.com/explore) using **Orbit**, Postman's agent-friendly search API. Built for AI coding agents that need to find the right APIs at the start of a project.
 
